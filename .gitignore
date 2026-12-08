@@ -1,0 +1,9 @@
+*.bak
+index_before_professional_photo.html
+.env
+.venv/
+venv/
+__pycache__/
+*.db
+*.sqlite
+*.sqlite3
